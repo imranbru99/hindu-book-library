@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#e7e5e4"/>
+  <text x="70" y="100" fill="#1c1917" font-family="Georgia, serif" font-size="40">Granthashala</text>
+  <rect x="70" y="180" width="350" height="460" rx="18" fill="#fff"/><text x="94" y="240" fill="#9a3412" font-family="Georgia, serif" font-size="22">Title</text><text x="94" y="320" fill="#0f172a" font-family="Georgia, serif" font-size="22">Title 1 · Author 1 · Shelf 1</text><rect x="470" y="180" width="350" height="460" rx="18" fill="#fff"/><text x="494" y="240" fill="#9a3412" font-family="Georgia, serif" font-size="22">Author</text><text x="494" y="320" fill="#0f172a" font-family="Georgia, serif" font-size="22">Title 2 · Author 2 · Shelf 2</text><rect x="870" y="180" width="350" height="460" rx="18" fill="#fff"/><text x="894" y="240" fill="#9a3412" font-family="Georgia, serif" font-size="22">Shelf</text><text x="894" y="320" fill="#0f172a" font-family="Georgia, serif" font-size="22">Title 3 · Author 3 · Shelf 3</text>
+</svg>
